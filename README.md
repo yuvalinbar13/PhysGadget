@@ -1,2 +1,1 @@
-# PhysGadget
-PhysGadget game builds (auto-update releases)
+https://github.com/yuvalinbar13/PhysGadget/releases/latest
